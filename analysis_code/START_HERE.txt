@@ -1,0 +1,17 @@
+TEXAS WBGT ANALYSIS — START HERE
+
+1. Copy your cleaned CSV into this folder:
+   data\WBGT+HEAT_cleaned_excluding_32.803272_-96.841213.csv.gz
+
+2. Double-click run_windows.bat.
+
+3. The script installs the Python packages, reads the data, and opens:
+   outputs\wbgt_report.html
+
+4. On the first run it creates data\station_classes.csv. Open it in Excel and
+   enter 2 or 3 in UIL_Class for each station using the official UIL map.
+   Save the file and rerun the program for the actual mixed-class analysis.
+
+The existing sample report is in sample_output\wbgt_report.html. It uses
+separate Class 2 and Class 3 threshold scenarios because no station class
+assignments have yet been entered.
